@@ -1,0 +1,26 @@
+9-ball
+Copyright 2026 ColorsChat AI, Inc.
+
+This product includes software and documentation developed by
+ColorsChat AI, Inc. (https://colorschat.com).
+
+The contents of this repository, including the installers and the OSAMP
+documents (OSAMP_Technical_Whitepaper_v0.81.pdf,
+OSAMP_Engineering_Introduction.pdf and the files in more/), are licensed
+under the Apache License, Version 2.0, except as noted below. See the
+LICENSE file.
+
+LEGAL-AGREEMENT-v1.0.md is the ColorsChat AI, Inc. Software License,
+Acceptable Use and Terms of Sale. It is not licensed under the Apache
+License, Version 2.0. All rights reserved.
+
+Third-party software installed by these installers
+--------------------------------------------------
+The installers download and install the following software at install
+time. It is not included in this repository and remains subject to its
+own license:
+
+- OpenClaw (https://github.com/openclaw/openclaw), MIT License,
+  copyright OpenClaw Foundation.
+- Ollama (https://github.com/ollama/ollama), MIT License, where used.
+- AI models selected during installation, each under its own license.

@@ -18,6 +18,8 @@ Then read `REVIEW-1.md` through `REVIEW-4.md`. Each note is one stage: five piec
 | --- | --- |
 | `osamp/` | The program: gate, covenant, Contract Zero, profile, and Postbox. |
 | `tests/` | The checks reviewers can run. |
+| `LICENSE`, `NOTICE` | Apache License 2.0 and copyright notices. |
+| `LEGAL-AGREEMENT-v1.0.md` | Software License, Acceptable Use and Terms of Sale. |
 | `more/` | Older notes. The previous whitepaper PDF lives here. |
 | `OSAMP-Architecture.md` | Plain-language architecture for this slice. |
 | `REVIEW-1.md` | Review note for submission 1, the foundation. |
@@ -65,4 +67,8 @@ On Mac, `bash 49-mac.sh --dry-run` or `./OSAMP-Mac`. On Windows, run `OSAMP-Wind
 - [OSAMP Contract Outline v0.1](OSAMP_Contract_Outline_v0.1_2026-11-24.txt) is the current implementation outline.
 - The previous whitepaper PDF, v0.81, is in [more/](more/).
 
-A license for this code has not been chosen yet.
+## License
+
+9-ball, including the OSAMP documents, is licensed under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for copyright and third-party notices.
+
+Use of ColorsChat AI, Inc. software is subject to the [Software License, Acceptable Use and Terms of Sale](LEGAL-AGREEMENT-v1.0.md).
